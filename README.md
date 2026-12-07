@@ -7,7 +7,7 @@ Garozzo-duPont（Papi SNABU 2K）橋牌叫牌制度的中文講義，附一個�
 | 頁面 | 內容 |
 |---|---|
 | [講義](https://bonki1268.github.io/Garozzo-duPont-Learn/) | 九章講義：開叫範圍、應叫、接力、競叫、待確認清單與練習題 |
-| [叫序瀏覽器](https://bonki1268.github.io/Garozzo-duPont-Learn/tool.html) | 23 棵叫序樹，可搜尋叫序或意義，逐層查看後續叫品 |
+| [叫序瀏覽器](https://bonki1268.github.io/Garozzo-duPont-Learn/tool.html) | 28 棵叫序樹，可搜尋叫序或意義，逐層查看後續叫品 |
 
 ## 講義章節
 
@@ -39,7 +39,7 @@ Garozzo-duPont（Papi SNABU 2K）橋牌叫牌制度的中文講義，附一個�
 ├── tool.html        叫序瀏覽器
 ├── css/style.css    兩頁共用樣式
 └── js/
-    ├── data.js      23 棵叫序樹資料
+    ├── data.js      28 棵叫序樹資料
     ├── tool.js      瀏覽器邏輯（搜尋、逐層瀏覽）
     └── lecture.js   講義互動（叫牌卡跳轉、練習題勾選）
 ```
