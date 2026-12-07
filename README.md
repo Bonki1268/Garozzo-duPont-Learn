@@ -7,13 +7,13 @@ Garozzo-duPont（Papi SNABU 2K）橋牌叫牌制度的中文講義，附一個�
 | 頁面 | 內容 |
 |---|---|
 | [講義](https://bonki1268.github.io/Garozzo-duPont-Learn/) | 九章講義：開叫範圍、應叫、接力、競叫、待確認清單與練習題 |
-| [叫序瀏覽器](https://bonki1268.github.io/Garozzo-duPont-Learn/tool.html) | 28 棵叫序樹，可搜尋叫序或意義，逐層查看後續叫品 |
+| [叫序瀏覽器](https://bonki1268.github.io/Garozzo-duPont-Learn/tool.html) | 29 棵叫序樹，可搜尋叫序或意義，逐層查看後續叫品 |
 
 ## 講義章節
 
 1. 文獻說明（含記號約定）
 2. 開叫總覽與整體風格
-3. 通用工具：GAR 接力、Checkback 與 2N Transfer、加叫後的問叫、扣叫原則
+3. 通用工具：GAR 接力、XYZ、加叫後的問叫、扣叫原則
 4. 1♣ 開叫
 5. 1♦ 開叫（含本隊補充：1♦–1M–2♦–2oM）
 6. 高花開叫：Gazilli、1M–2♣ GAR、集中單套跳應叫
@@ -39,7 +39,7 @@ Garozzo-duPont（Papi SNABU 2K）橋牌叫牌制度的中文講義，附一個�
 ├── tool.html        叫序瀏覽器
 ├── css/style.css    兩頁共用樣式
 └── js/
-    ├── data.js      28 棵叫序樹資料
+    ├── data.js      29 棵叫序樹資料
     ├── tool.js      瀏覽器邏輯（搜尋、逐層瀏覽）
     └── lecture.js   講義互動（叫牌卡跳轉、練習題勾選）
 ```
