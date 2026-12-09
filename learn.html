@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快速學會 G-dP · Garozzo-duPont</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+Symbols+2&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="table">
+ <div class="in">
+  <div class="top"><h1>快速學會 G-dP</h1><p>只記入口、模板和差異，其餘靠主動回想</p><a class="golink" href="index.html">← 講義</a><a class="golink" href="tool.html">叫序瀏覽器 →</a></div>
+ </div>
+</header>
+
+<nav class="nav scroll" aria-label="步驟"><a href="#road">路線圖</a><a href="#s1">1 · 骨架</a><a href="#s2">2 · 四個模板</a><a href="#s3">3 · 差異卡</a><a href="#s4">4 · 主動回想</a><a href="#s5">5 · 發牌對叫</a></nav>
+
+<main>
+<section class="chap" id="road"><p class="no">怎麼用這一頁</p><h2>五步路線圖</h2>
+<p>G-dP 有 29 棵叫序樹，一棵一棵背很慢。這頁的做法是先記住每個開叫從哪裡進入接力，再學四個重複出現的模板，最後只記「哪裡跟模板不一樣」，並用主動回想反覆練。勾選會存在這個瀏覽器。</p>
+<ol class="ln-road" id="roadList"></ol>
+</section>
+
+<section class="chap" id="s1"><p class="no">第一步 · 約 1 天</p><h2>骨架：開叫範圍與接力入口</h2>
+<p>先遮住右欄自己說一遍，再點格子對答案。兩張表都能一口氣說對，就可以進第二步。</p>
+<div class="ctl ln-ctl"><button type="button" data-mask="on">全部遮住</button><button type="button" data-mask="off">全部顯示</button></div>
+<h3>開叫範圍</h3>
+<div class="scroll"><table class="kv ln-mask" id="tOpen"><thead><tr><th>開叫</th><th>意義</th></tr></thead><tbody></tbody></table></div>
+<h3>接力入口</h3>
+<p>入口記住了，後面都只是套模板。</p>
+<div class="scroll"><table class="kv ln-mask" id="tEntry"><thead><tr><th>叫序</th><th>從這裡進入什麼</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section class="chap" id="s2"><p class="no">第二步 · 約 4 天</p><h2>四個模板</h2>
+<p>GAR、Gazilli、模糊逆叫和單加叫是 G-dP 的四大結構，先讀每個模板的「原則」，再逐段展開看完整回答。點叫序會在叫序瀏覽器打開那一步。</p>
+<div id="tpl"></div>
+</section>
+
+<section class="chap" id="s3"><p class="no">第三步 · 每天 10 分鐘</p><h2>差異卡</h2>
+<p>只收「和模板或一般 2/1 不一樣」的地方。先看正面自己回答，再點卡片翻面。記住了就勾起來，可以隱藏。</p>
+<div class="ln-filter" id="cardFilter" role="group" aria-label="篩選差異卡"></div>
+<p class="ln-count" id="cardCount"></p>
+<div class="ln-cards" id="cards"></div>
+</section>
+
+<section class="chap" id="s4"><p class="no">第四步 · 每天 10–15 分鐘</p><h2>主動回想：遮住意思猜叫品</h2>
+<p>從叫序瀏覽器的 29 棵樹裡隨機抽一個叫序。先自己說出最後一個叫品的意思，再顯示答案。按「不會」的會比較常再出現，連續答對的會越來越少出現。</p>
+<div class="ln-quiz">
+ <div class="ln-qhead">
+  <label for="qGroup">範圍</label>
+  <select id="qGroup"></select>
+  <span class="ln-stat" id="qStat"></span>
+ </div>
+ <div class="board ln-board" aria-live="polite">
+  <div class="auction" id="qAuction"></div>
+  <p class="here" id="qMeaning"></p>
+  <div class="ctl" id="qCtl"></div>
+  <p class="foot">快捷鍵：空白鍵顯示答案，1 = 不會，2 = 會了。</p>
+ </div>
+ <div class="ctl"><button type="button" id="qReset">清除練習紀錄</button></div>
+</div>
+</section>
+
+<section class="chap" id="s5"><p class="no">第五步 · 每週一次</p><h2>發牌對叫</h2>
+<p>和搭檔各看一手牌，只叫不打。叫完用叫序瀏覽器逐步對照；叫不下去或兩人理解不同的序列，記進講義第九章的待確認清單，下次一起決議。</p>
+<div class="ctl ln-ctl">
+ <button type="button" id="deal">發一副牌</button>
+ <label class="ln-opt"><input type="checkbox" id="dealOpen" checked> 北家至少 12 點（能開叫）</label>
+ <label class="ln-opt"><input type="checkbox" id="dealGF"> 南北合計至少 25 點（練接力）</label>
+</div>
+<div class="ln-deal" id="dealBox"></div>
+</section>
+</main>
+
+<footer>內容整理自講義與叫序瀏覽器的 29 棵叫序樹；練習進度只存在這個瀏覽器（localStorage）。</footer>
+<script src="js/data.js"></script>
+<script src="js/learn.js"></script>
+</body>
+</html>
